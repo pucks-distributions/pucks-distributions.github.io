@@ -8,44 +8,55 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <style>
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
+<style>
+    html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: black;
+    }
 
-        .audio-page {
-            position: fixed;
-            inset: 0;
-            width: 100vw;
-            height: 100vh;
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 100vh;
+        overflow: hidden;
 
-            background-image: url("images/7_Jason_Hirata_06.jpg");
-            background-size: cover;
-            background-position: center center;
-            background-repeat: no-repeat;
+        background-image: url("images/7_Jason_Hirata_06.jpg") !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+    }
 
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+    .audio-page {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        background: transparent;
 
-        .play-button {
-            background: none;
-            border: none;
-            color: white;
-            font-size: 45px;
-            cursor: pointer;
-            padding: 20px;
-        }
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
-        .play-button:hover {
-            opacity: 0.6;
-        }
-    </style>
+    .play-button {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 45px;
+        cursor: pointer;
+        padding: 20px;
+    }
+
+    .play-button:hover {
+        opacity: 0.6;
+    }
+</style>
 </head>
 
 <body>
