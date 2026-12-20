@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Céline Mathieu – Recording of Diagnosis, Soundfile, 22 min, 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .audio-page {
+            position: fixed;
+            inset: 0;
+            background-image: url("images/7_Jason_Hirata_06.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .play-button {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 45px;
+            cursor: pointer;
+            padding: 20px;
+        }
+
+        .play-button:hover {
+            opacity: 0.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="audio-page">
+
+        <button class="play-button" id="playButton"
+                aria-label="Play audio">
+            ▶
+        </button>
+
+        <audio id="myAudio" preload="metadata">
+            <source src="audio/recording.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+        </audio>
+
+    </main>
+
+    <script>
+        const audio = document.getElementById("myAudio");
+        const button = document.getElementById("playButton");
+
+        button.addEventListener("click", function() {
+            if (audio.paused) {
+                audio.play();
+                button.textContent = "Ⅱ";
+                button.setAttribute("aria-label", "Pause audio");
+            } else {
+                audio.pause();
+                button.textContent = "▶";
+                button.setAttribute("aria-label", "Play audio");
+            }
+        });
+
+        audio.addEventListener("ended", function() {
+            button.textContent = "▶";
+            button.setAttribute("aria-label", "Play audio");
+        });
+    </script>
+
+</body>
+</html>
